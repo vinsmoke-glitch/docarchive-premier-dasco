@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Offline — DocArchive</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: #f8fafc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    color: #1e293b;
+  }
+  .card {
+    text-align: center;
+    background: #fff;
+    border-radius: 16px;
+    padding: 48px 40px;
+    max-width: 360px;
+    box-shadow: 0 4px 24px rgba(0,0,0,.08);
+  }
+  .icon { font-size: 56px; margin-bottom: 16px; }
+  h1 { font-size: 22px; font-weight: 700; margin-bottom: 8px; }
+  p  { font-size: 14px; color: #64748b; line-height: 1.6; margin-bottom: 24px; }
+  button {
+    background: #1a2e4a;
+    color: #fff;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+  button:active { opacity: .85; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="icon">📡</div>
+    <h1>Tidak ada koneksi</h1>
+    <p>Sepertinya kamu sedang offline. Periksa koneksi internet dan coba lagi.</p>
+    <button onclick="window.location.reload()">Coba Lagi</button>
+  </div>
+</body>
+</html>

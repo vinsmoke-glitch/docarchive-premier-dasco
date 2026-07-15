@@ -1,0 +1,12 @@
+{{--
+=============================================================================
+TAMBAHKAN ini ke routes/web.php — di dalam Route::middleware('auth') group
+=============================================================================
+
+// Push notification subscription
+Route::post('/push/subscribe',   [PushSubscriptionController::class, 'store'])  ->name('push.subscribe');
+Route::post('/push/unsubscribe', [PushSubscriptionController::class, 'destroy'])->name('push.unsubscribe');
+
+Dan tambahkan use statement di bagian atas web.php:
+use App\Http\Controllers\PushSubscriptionController;
+--}}
